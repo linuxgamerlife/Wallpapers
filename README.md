@@ -67,7 +67,7 @@ Select the cloned `ultrawide` folder as your wallpaper source in your desktop en
 <!-- gallery:start -->
 ## Ultrawide Gallery
 
-Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full-resolution image.
+Browse all **353 wallpapers**, newest first. Select a thumbnail to open the full-resolution image.
 
 <p align="center">
 <a href="./ultrawide/0377.jpg"><img src="./thumbnails/ultrawide/0377.webp" width="240" alt="Wallpaper 0377" title="Wallpaper 0377" /></a>
@@ -129,13 +129,11 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0319.jpg"><img src="./thumbnails/ultrawide/0319.webp" width="240" alt="Wallpaper 0319" title="Wallpaper 0319" /></a>
 <a href="./ultrawide/0318.jpg"><img src="./thumbnails/ultrawide/0318.webp" width="240" alt="Wallpaper 0318" title="Wallpaper 0318" /></a>
 <a href="./ultrawide/0317.jpg"><img src="./thumbnails/ultrawide/0317.webp" width="240" alt="Wallpaper 0317" title="Wallpaper 0317" /></a>
-<a href="./ultrawide/0316.jpg"><img src="./thumbnails/ultrawide/0316.webp" width="240" alt="Wallpaper 0316" title="Wallpaper 0316" /></a>
 <a href="./ultrawide/0315.jpg"><img src="./thumbnails/ultrawide/0315.webp" width="240" alt="Wallpaper 0315" title="Wallpaper 0315" /></a>
 <a href="./ultrawide/0314.jpg"><img src="./thumbnails/ultrawide/0314.webp" width="240" alt="Wallpaper 0314" title="Wallpaper 0314" /></a>
 <a href="./ultrawide/0313.jpg"><img src="./thumbnails/ultrawide/0313.webp" width="240" alt="Wallpaper 0313" title="Wallpaper 0313" /></a>
 <a href="./ultrawide/0312.jpg"><img src="./thumbnails/ultrawide/0312.webp" width="240" alt="Wallpaper 0312" title="Wallpaper 0312" /></a>
 <a href="./ultrawide/0311.jpg"><img src="./thumbnails/ultrawide/0311.webp" width="240" alt="Wallpaper 0311" title="Wallpaper 0311" /></a>
-<a href="./ultrawide/0310.png"><img src="./thumbnails/ultrawide/0310.webp" width="240" alt="Wallpaper 0310" title="Wallpaper 0310" /></a>
 <a href="./ultrawide/0309.jpg"><img src="./thumbnails/ultrawide/0309.webp" width="240" alt="Wallpaper 0309" title="Wallpaper 0309" /></a>
 <a href="./ultrawide/0308.jpg"><img src="./thumbnails/ultrawide/0308.webp" width="240" alt="Wallpaper 0308" title="Wallpaper 0308" /></a>
 <a href="./ultrawide/0307.jpg"><img src="./thumbnails/ultrawide/0307.webp" width="240" alt="Wallpaper 0307" title="Wallpaper 0307" /></a>
@@ -194,7 +192,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0252.png"><img src="./thumbnails/ultrawide/0252.webp" width="240" alt="Wallpaper 0252" title="Wallpaper 0252" /></a>
 <a href="./ultrawide/0251.jpg"><img src="./thumbnails/ultrawide/0251.webp" width="240" alt="Wallpaper 0251" title="Wallpaper 0251" /></a>
 <a href="./ultrawide/0250.jpg"><img src="./thumbnails/ultrawide/0250.webp" width="240" alt="Wallpaper 0250" title="Wallpaper 0250" /></a>
-<a href="./ultrawide/0249.jpg"><img src="./thumbnails/ultrawide/0249.webp" width="240" alt="Wallpaper 0249" title="Wallpaper 0249" /></a>
 <a href="./ultrawide/0247.jpg"><img src="./thumbnails/ultrawide/0247.webp" width="240" alt="Wallpaper 0247" title="Wallpaper 0247" /></a>
 <a href="./ultrawide/0246.jpg"><img src="./thumbnails/ultrawide/0246.webp" width="240" alt="Wallpaper 0246" title="Wallpaper 0246" /></a>
 <a href="./ultrawide/0245.jpg"><img src="./thumbnails/ultrawide/0245.webp" width="240" alt="Wallpaper 0245" title="Wallpaper 0245" /></a>
@@ -202,7 +199,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0243.jpg"><img src="./thumbnails/ultrawide/0243.webp" width="240" alt="Wallpaper 0243" title="Wallpaper 0243" /></a>
 <a href="./ultrawide/0242.jpg"><img src="./thumbnails/ultrawide/0242.webp" width="240" alt="Wallpaper 0242" title="Wallpaper 0242" /></a>
 <a href="./ultrawide/0241.jpg"><img src="./thumbnails/ultrawide/0241.webp" width="240" alt="Wallpaper 0241" title="Wallpaper 0241" /></a>
-<a href="./ultrawide/0240.jpg"><img src="./thumbnails/ultrawide/0240.webp" width="240" alt="Wallpaper 0240" title="Wallpaper 0240" /></a>
 <a href="./ultrawide/0239.jpg"><img src="./thumbnails/ultrawide/0239.webp" width="240" alt="Wallpaper 0239" title="Wallpaper 0239" /></a>
 <a href="./ultrawide/0238.jpg"><img src="./thumbnails/ultrawide/0238.webp" width="240" alt="Wallpaper 0238" title="Wallpaper 0238" /></a>
 <a href="./ultrawide/0237.jpg"><img src="./thumbnails/ultrawide/0237.webp" width="240" alt="Wallpaper 0237" title="Wallpaper 0237" /></a>
@@ -217,7 +213,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0228.png"><img src="./thumbnails/ultrawide/0228.webp" width="240" alt="Wallpaper 0228" title="Wallpaper 0228" /></a>
 <a href="./ultrawide/0227.jpg"><img src="./thumbnails/ultrawide/0227.webp" width="240" alt="Wallpaper 0227" title="Wallpaper 0227" /></a>
 <a href="./ultrawide/0226.jpg"><img src="./thumbnails/ultrawide/0226.webp" width="240" alt="Wallpaper 0226" title="Wallpaper 0226" /></a>
-<a href="./ultrawide/0225.png"><img src="./thumbnails/ultrawide/0225.webp" width="240" alt="Wallpaper 0225" title="Wallpaper 0225" /></a>
 <a href="./ultrawide/0224.jpg"><img src="./thumbnails/ultrawide/0224.webp" width="240" alt="Wallpaper 0224" title="Wallpaper 0224" /></a>
 <a href="./ultrawide/0223.png"><img src="./thumbnails/ultrawide/0223.webp" width="240" alt="Wallpaper 0223" title="Wallpaper 0223" /></a>
 <a href="./ultrawide/0222.png"><img src="./thumbnails/ultrawide/0222.webp" width="240" alt="Wallpaper 0222" title="Wallpaper 0222" /></a>
@@ -248,7 +243,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0197.jpg"><img src="./thumbnails/ultrawide/0197.webp" width="240" alt="Wallpaper 0197" title="Wallpaper 0197" /></a>
 <a href="./ultrawide/0196.png"><img src="./thumbnails/ultrawide/0196.webp" width="240" alt="Wallpaper 0196" title="Wallpaper 0196" /></a>
 <a href="./ultrawide/0195.png"><img src="./thumbnails/ultrawide/0195.webp" width="240" alt="Wallpaper 0195" title="Wallpaper 0195" /></a>
-<a href="./ultrawide/0193.jpg"><img src="./thumbnails/ultrawide/0193.webp" width="240" alt="Wallpaper 0193" title="Wallpaper 0193" /></a>
 <a href="./ultrawide/0192.jpg"><img src="./thumbnails/ultrawide/0192.webp" width="240" alt="Wallpaper 0192" title="Wallpaper 0192" /></a>
 <a href="./ultrawide/0191.jpg"><img src="./thumbnails/ultrawide/0191.webp" width="240" alt="Wallpaper 0191" title="Wallpaper 0191" /></a>
 <a href="./ultrawide/0190.png"><img src="./thumbnails/ultrawide/0190.webp" width="240" alt="Wallpaper 0190" title="Wallpaper 0190" /></a>
@@ -368,7 +362,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0071.jpg"><img src="./thumbnails/ultrawide/0071.webp" width="240" alt="Wallpaper 0071" title="Wallpaper 0071" /></a>
 <a href="./ultrawide/0070.jpg"><img src="./thumbnails/ultrawide/0070.webp" width="240" alt="Wallpaper 0070" title="Wallpaper 0070" /></a>
 <a href="./ultrawide/0069.jpg"><img src="./thumbnails/ultrawide/0069.webp" width="240" alt="Wallpaper 0069" title="Wallpaper 0069" /></a>
-<a href="./ultrawide/0068.jpg"><img src="./thumbnails/ultrawide/0068.webp" width="240" alt="Wallpaper 0068" title="Wallpaper 0068" /></a>
 <a href="./ultrawide/0066.jpg"><img src="./thumbnails/ultrawide/0066.webp" width="240" alt="Wallpaper 0066" title="Wallpaper 0066" /></a>
 <a href="./ultrawide/0065.jpg"><img src="./thumbnails/ultrawide/0065.webp" width="240" alt="Wallpaper 0065" title="Wallpaper 0065" /></a>
 <a href="./ultrawide/0064.jpg"><img src="./thumbnails/ultrawide/0064.webp" width="240" alt="Wallpaper 0064" title="Wallpaper 0064" /></a>
@@ -400,7 +393,6 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0038.jpg"><img src="./thumbnails/ultrawide/0038.webp" width="240" alt="Wallpaper 0038" title="Wallpaper 0038" /></a>
 <a href="./ultrawide/0037.jpg"><img src="./thumbnails/ultrawide/0037.webp" width="240" alt="Wallpaper 0037" title="Wallpaper 0037" /></a>
 <a href="./ultrawide/0036.png"><img src="./thumbnails/ultrawide/0036.webp" width="240" alt="Wallpaper 0036" title="Wallpaper 0036" /></a>
-<a href="./ultrawide/0035.jpg"><img src="./thumbnails/ultrawide/0035.webp" width="240" alt="Wallpaper 0035" title="Wallpaper 0035" /></a>
 <a href="./ultrawide/0032.jpg"><img src="./thumbnails/ultrawide/0032.webp" width="240" alt="Wallpaper 0032" title="Wallpaper 0032" /></a>
 <a href="./ultrawide/0031.jpg"><img src="./thumbnails/ultrawide/0031.webp" width="240" alt="Wallpaper 0031" title="Wallpaper 0031" /></a>
 <a href="./ultrawide/0029.jpg"><img src="./thumbnails/ultrawide/0029.webp" width="240" alt="Wallpaper 0029" title="Wallpaper 0029" /></a>
@@ -414,16 +406,21 @@ Browse all **356 wallpapers**, newest first. Select a thumbnail to open the full
 <a href="./ultrawide/0021.jpg"><img src="./thumbnails/ultrawide/0021.webp" width="240" alt="Wallpaper 0021" title="Wallpaper 0021" /></a>
 <a href="./ultrawide/0020.jpg"><img src="./thumbnails/ultrawide/0020.webp" width="240" alt="Wallpaper 0020" title="Wallpaper 0020" /></a>
 <a href="./ultrawide/0018.webp"><img src="./thumbnails/ultrawide/0018.webp" width="240" alt="Wallpaper 0018" title="Wallpaper 0018" /></a>
+<a href="./ultrawide/0017.jpg"><img src="./thumbnails/ultrawide/0017.webp" width="240" alt="Wallpaper 0017" title="Wallpaper 0017" /></a>
 <a href="./ultrawide/0016.jpg"><img src="./thumbnails/ultrawide/0016.webp" width="240" alt="Wallpaper 0016" title="Wallpaper 0016" /></a>
 <a href="./ultrawide/0015.jpg"><img src="./thumbnails/ultrawide/0015.webp" width="240" alt="Wallpaper 0015" title="Wallpaper 0015" /></a>
+<a href="./ultrawide/0014.jpg"><img src="./thumbnails/ultrawide/0014.webp" width="240" alt="Wallpaper 0014" title="Wallpaper 0014" /></a>
+<a href="./ultrawide/0013.jpg"><img src="./thumbnails/ultrawide/0013.webp" width="240" alt="Wallpaper 0013" title="Wallpaper 0013" /></a>
 <a href="./ultrawide/0012.png"><img src="./thumbnails/ultrawide/0012.webp" width="240" alt="Wallpaper 0012" title="Wallpaper 0012" /></a>
 <a href="./ultrawide/0011.jpg"><img src="./thumbnails/ultrawide/0011.webp" width="240" alt="Wallpaper 0011" title="Wallpaper 0011" /></a>
+<a href="./ultrawide/0010.jpg"><img src="./thumbnails/ultrawide/0010.webp" width="240" alt="Wallpaper 0010" title="Wallpaper 0010" /></a>
 <a href="./ultrawide/0009.jpg"><img src="./thumbnails/ultrawide/0009.webp" width="240" alt="Wallpaper 0009" title="Wallpaper 0009" /></a>
 <a href="./ultrawide/0008.jpg"><img src="./thumbnails/ultrawide/0008.webp" width="240" alt="Wallpaper 0008" title="Wallpaper 0008" /></a>
 <a href="./ultrawide/0007.jpg"><img src="./thumbnails/ultrawide/0007.webp" width="240" alt="Wallpaper 0007" title="Wallpaper 0007" /></a>
 <a href="./ultrawide/0006.jpg"><img src="./thumbnails/ultrawide/0006.webp" width="240" alt="Wallpaper 0006" title="Wallpaper 0006" /></a>
 <a href="./ultrawide/0005.jpg"><img src="./thumbnails/ultrawide/0005.webp" width="240" alt="Wallpaper 0005" title="Wallpaper 0005" /></a>
 <a href="./ultrawide/0004.jpg"><img src="./thumbnails/ultrawide/0004.webp" width="240" alt="Wallpaper 0004" title="Wallpaper 0004" /></a>
+<a href="./ultrawide/0003.jpg"><img src="./thumbnails/ultrawide/0003.webp" width="240" alt="Wallpaper 0003" title="Wallpaper 0003" /></a>
 <a href="./ultrawide/0002.jpg"><img src="./thumbnails/ultrawide/0002.webp" width="240" alt="Wallpaper 0002" title="Wallpaper 0002" /></a>
 <a href="./ultrawide/0001.jpg"><img src="./thumbnails/ultrawide/0001.webp" width="240" alt="Wallpaper 0001" title="Wallpaper 0001" /></a>
 </p>
