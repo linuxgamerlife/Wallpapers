@@ -35,6 +35,8 @@ Thanks to Smitty for the wallpaper links.
 | [Wallpaper-House](https://wallpaper-house.com/) | Desktop wallpapers in varied styles and resolutions |
 | [Wallpaper-cg](https://wallpapercg.com) | Explore thousands of high resolution wallpapers |
 | [Wallpapers Alchemy](https://www.wallpaperalchemy.com) | Explore a Collection of High-Quality Wallpapers |
+| [4kwallpapers](https://4kwallpapers.com) |Original wallpapers. No AI clutter |
+
 
 ---
 
